@@ -529,3 +529,87 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Celestine
+  description: >-
+    A fast, native notes app for Mac, Windows and Linux. Pages format as you
+    type, collections show as a list, table, board or calendar, a journal keeps
+    a page for every day, and sync is end-to-end encrypted.
+  url: https://celestine.halid.dev
+  author: imhalid
+  mode: native
+  image: images/celestine.jpg
+
+- name: MyGo Launcher
+  description: >-
+    A portable Windows launcher for the programs, files and folders you use
+    every day, drawn with MyGo's native UI. Group items into pages, click one to
+    run it and stop it from the same grid, and keep icons, layout and running
+    time in a data folder next to the executable.
+  url: https://github.com/canwdev/mygo-launcher
+  author: canwdev
+  mode: native
+  image: images/mygo-launcher.jpg
+
+- name: mygo-shell
+  description: >-
+    An Xshell-style terminal in Go for Windows, macOS and Linux. Tabs mix local
+    shells with SSH sessions, credentials are asked for the way Xshell asks them
+    (password, a key or keyboard-interactive), and the terminal itself is
+    Ghostty's VT core.
+  url: https://github.com/tyjiosen/mygo-shell
+  author: tyjiosen
+  mode: native
+  image: images/mygo-shell.jpg
+
+- name: MyGo Video
+  description: >-
+    A native video player with a local library, WebDAV and IPTV built in, and
+    plugins for Bilibili, Youku and Tencent Video: 1080P DASH, danmaku, live
+    streams, and series grouped across sources.
+  url: https://github.com/pingfury108/mygo-video
+  author: pingfury108
+  mode: native
+  image: images/mygo-video.jpg
+
+- name: UniPac
+  description: >-
+    A place to inspect and act on global packages installed through different
+    package managers, including Homebrew, NPM, Cargo, Bun, Pip, Pipx and UV tool.
+  url: https://github.com/RUBisco0211/unipac
+  author: RUBisco0211
+  mode: native
+  image: images/unipac.png
+
+- name: Ramus
+  description: >-
+    A fast, open-source Git client for macOS, Windows and Linux that stays light
+    on large repositories: it lays out the Linux kernel's 1.5 million commits in
+    under a second. It reads Git's files itself and runs your own git for
+    every write, with line staging, a merge editor, history rewriting, and
+    GitHub and GitLab pull request reviews.
+  url: https://github.com/PythonShe/ramus
+  author: PythonShe
+  mode: native
+  image: images/ramus.jpg
+
+- name: Termini
+  description: >-
+    A terminal for Windows, macOS and Linux on MyGo's terminal plugin, with
+    themes, font and cursor settings and a choice of shell. On Windows it adds
+    an Explorer menu that opens it in a folder, as administrator too.
+  url: https://github.com/bestruirui/Termini
+  author: bestruirui
+  mode: native
+  image: images/termini.png
+
+- name: FrpTray
+  description: >-
+    A native Windows desktop manager for frp tunnels. Run multiple frpc
+    instances with form-based proxy and visitor configuration, live logs and
+    traffic charts, one-click start/stop, an embedded frp engine, and in-app
+    updates.
+  url: https://gitcode.com/zxy37/frptray
+  author: Bug2Coder
+  mode: native
+  image: images/frptray.jpg
