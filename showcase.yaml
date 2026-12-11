@@ -416,9 +416,10 @@
 
 - name: "Snapover · 桌临鸽"
   description: >-
-    Universal Clipboard between macOS and Windows. Share text, screenshots,
-    files and entire folders over a direct TLS 1.3 LAN connection, with instant
-    history search, quick paste and a built-in CLI—no cloud or account needed.
+    An open-source clipboard manager for macOS and Windows. Share text,
+    screenshots, files and folders between computers over a direct TLS 1.3
+    connection on your network, with history search, quick paste and a CLI, and
+    no cloud or account.
   url: https://github.com/2fa0/snapover
   author: "2fa0"
   mode: native
@@ -426,10 +427,10 @@
 
 - name: "Xylring · 木年轮"
   description: >-
-    A lightweight native Git cockpit for AI-assisted coding on macOS and
-    Windows. Track AI model/agent provenance, diff-scaled commit graphs,
-    cross-repo boards with CLI sync and lingering worktrees, plus diffs and hunk
-    staging—without opening a heavy IDE.
+    An open-source native Git client for macOS and Windows, made for coding with
+    AI agents. It records which model or agent made each commit, sizes the commit
+    graph by each diff, keeps several repositories and their worktrees on one
+    board with a CLI, and stages diffs by hunk.
   url: https://github.com/2fa0/xylring
   author: "2fa0"
   mode: native
