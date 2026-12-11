@@ -568,3 +568,12 @@
   author: pingfury108
   mode: native
   image: images/mygo-video.jpg
+
+- name: UniPac
+  description: >-
+    A place to inspect and act on global packages installed through different
+    package managers, including Homebrew, NPM, Cargo, Bun, Pip, Pipx and UV tool.
+  url: https://github.com/RUBisco0211/unipac
+  author: RUBisco0211
+  mode: native
+  image: images/unipac.png
